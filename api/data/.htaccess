@@ -1,0 +1,2 @@
+# Datafilerna och ofullständiga uppladdningar läses bara av PHP och ska inte gå att hämta direkt
+Require all denied

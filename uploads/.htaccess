@@ -1,0 +1,7 @@
+# Mappen är skrivbar för PHP (www-data) så att lärare kan ladda upp videor. På
+# cgi.arcada.fi körs alla användares PHP som www-data, så andra skript kan också
+# skriva här. Därför får inga skript i mappen köras. Videorna och miniatyrerna
+# levereras som vanliga filer.
+<FilesMatch "\.(php\d?|phtml|phar|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>

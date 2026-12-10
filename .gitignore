@@ -1,0 +1,17 @@
+# Beroenden (skapas med npm install)
+app/node_modules/
+tools/node_modules/
+
+# Byggd app (skapas med npm run build i app/)
+dist/
+dist-profile/
+
+# Data som API:t skapar när sidan används
+uploads/*
+!uploads/.htaccess
+api/data/tmp/
+api/data/uploads.json
+api/data/courses.json
+api/data/users/
+
+__pycache__/
