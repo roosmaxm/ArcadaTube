@@ -1,0 +1,839 @@
+{
+  "teachers": [
+    {
+      "id": "t1",
+      "name": "Anna Lindholm"
+    },
+    {
+      "id": "t2",
+      "name": "Mikko Virtanen"
+    },
+    {
+      "id": "t3",
+      "name": "Sara Ek"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "code": "IT-2041",
+      "teacherId": "t1",
+      "color": "#3b5bdb",
+      "name": {
+        "sv": "Webbutveckling med React",
+        "en": "Web development with React"
+      },
+      "description": {
+        "sv": "Komponentbaserad frontend-utveckling, state management och prestandaoptimering.",
+        "en": "Component-based front-end development, state management and performance optimisation."
+      }
+    },
+    {
+      "id": "c2",
+      "code": "IT-2023",
+      "teacherId": "t1",
+      "color": "#c2255c",
+      "name": {
+        "sv": "Människa–datorinteraktion",
+        "en": "Human–computer interaction"
+      },
+      "description": {
+        "sv": "Användarcentrerad design, tillgänglighet och utvärdering av gränssnitt.",
+        "en": "User-centred design, accessibility and evaluation of interfaces."
+      }
+    },
+    {
+      "id": "c3",
+      "code": "IT-1032",
+      "teacherId": "t2",
+      "color": "#2b8a3e",
+      "name": {
+        "sv": "Databaser och SQL",
+        "en": "Databases and SQL"
+      },
+      "description": {
+        "sv": "Relationsmodellen, normalisering och frågespråket SQL.",
+        "en": "The relational model, normalisation and the SQL query language."
+      }
+    },
+    {
+      "id": "c4",
+      "code": "IT-1045",
+      "teacherId": "t3",
+      "color": "#d9480f",
+      "name": {
+        "sv": "Algoritmer och datastrukturer",
+        "en": "Algorithms and data structures"
+      },
+      "description": {
+        "sv": "Analys av algoritmer, sortering, sökning och grundläggande datastrukturer.",
+        "en": "Analysis of algorithms, sorting, searching and basic data structures."
+      }
+    }
+  ],
+  "lectures": [
+    {
+      "id": "v1",
+      "courseId": "c1",
+      "week": 1,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v1.mp4",
+      "thumb": "v1.jpg",
+      "duration": 2297,
+      "title": {
+        "sv": "Föreläsning 1: Komponenter och JSX",
+        "en": "Lecture 1: Components and JSX"
+      },
+      "short": {
+        "sv": "Komponenter & JSX",
+        "en": "Components & JSX"
+      },
+      "description": {
+        "sv": "Vi går igenom kursens upplägg och bygger våra första React-komponenter. Fokus på hur JSX översätts till JavaScript och hur props används för att sätta ihop större gränssnitt av små delar.",
+        "en": "We go through the course structure and build our first React components. Focus on how JSX is translated into JavaScript and how props are used to compose larger interfaces from small parts."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Introduktion till kursen",
+            "en": "Introduction to the course"
+          },
+          "lines": [
+            "Välkommen till kursen Webbutveckling med React.",
+            "Idag går vi igenom upplägget och de första grunderna."
+          ]
+        },
+        {
+          "t": 574,
+          "title": {
+            "sv": "Vad är en komponent?",
+            "en": "What is a component?"
+          },
+          "lines": [
+            "En komponent är en funktion som returnerar gränssnitt.",
+            "Tänk på komponenter som byggklossar som kan återanvändas."
+          ]
+        },
+        {
+          "t": 1148,
+          "title": {
+            "sv": "JSX under huven",
+            "en": "JSX under the hood"
+          },
+          "lines": [
+            "JSX ser ut som HTML men är egentligen JavaScript.",
+            "Varje element översätts till ett anrop som skapar ett objekt."
+          ]
+        },
+        {
+          "t": 1723,
+          "title": {
+            "sv": "Props och komposition",
+            "en": "Props and composition"
+          },
+          "lines": [
+            "Props är komponentens indata och ska inte ändras inuti komponenten.",
+            "Genom komposition bygger vi stora vyer av små delar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "courseId": "c1",
+      "week": 2,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v2.mp4",
+      "thumb": "v2.jpg",
+      "duration": 2734,
+      "title": {
+        "sv": "Föreläsning 2: State och hooks",
+        "en": "Lecture 2: State and hooks"
+      },
+      "short": {
+        "sv": "State & hooks",
+        "en": "State & hooks"
+      },
+      "description": {
+        "sv": "Hur React håller reda på data som förändras över tid. Vi introducerar useState och useEffect och diskuterar vanliga fallgropar.",
+        "en": "How React keeps track of data that changes over time. We introduce useState and useEffect and discuss common pitfalls."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Repetition",
+            "en": "Recap"
+          },
+          "lines": [
+            "Förra veckan pratade vi om komponenter och props.",
+            "Idag ska vi göra komponenterna interaktiva."
+          ]
+        },
+        {
+          "t": 684,
+          "title": {
+            "sv": "useState",
+            "en": "useState"
+          },
+          "lines": [
+            "useState returnerar ett värde och en funktion för att uppdatera det.",
+            "När state ändras renderar React om komponenten."
+          ]
+        },
+        {
+          "t": 1367,
+          "title": {
+            "sv": "useEffect och sidoeffekter",
+            "en": "useEffect and side effects"
+          },
+          "lines": [
+            "Sidoeffekter är allt som sker utanför renderingen.",
+            "Beroendelistan styr när effekten körs på nytt."
+          ]
+        },
+        {
+          "t": 2050,
+          "title": {
+            "sv": "Vanliga misstag",
+            "en": "Common mistakes"
+          },
+          "lines": [
+            "Ett vanligt misstag är att mutera state direkt.",
+            "Ett annat är att glömma beroenden i useEffect."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "courseId": "c1",
+      "week": 3,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v3.mp4",
+      "thumb": "v3.jpg",
+      "duration": 3121,
+      "title": {
+        "sv": "Föreläsning 3: Prestanda – memo, lazy och Suspense",
+        "en": "Lecture 3: Performance – memo, lazy and Suspense"
+      },
+      "short": {
+        "sv": "Prestanda i React",
+        "en": "Performance in React"
+      },
+      "description": {
+        "sv": "Varför renderar React om, och när spelar det roll? Vi mäter med React Profiler och optimerar med memoization och koddelning.",
+        "en": "Why does React re-render, and when does it matter? We measure with React Profiler and optimise with memoisation and code splitting."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Varför renderar React om?",
+            "en": "Why does React re-render?"
+          },
+          "lines": [
+            "En komponent renderas om när dess state eller props ändras.",
+            "Även föräldrar som renderas om påverkar sina barn."
+          ]
+        },
+        {
+          "t": 624,
+          "title": {
+            "sv": "React.memo och useMemo",
+            "en": "React.memo and useMemo"
+          },
+          "lines": [
+            "Memoization sparar resultatet av en beräkning.",
+            "Men memoization har också en kostnad och ska användas med eftertanke."
+          ]
+        },
+        {
+          "t": 1248,
+          "title": {
+            "sv": "Koddelning med lazy",
+            "en": "Code splitting with lazy"
+          },
+          "lines": [
+            "Med lazy laddas en komponent först när den behövs.",
+            "Det minskar storleken på den första nedladdningen."
+          ]
+        },
+        {
+          "t": 1873,
+          "title": {
+            "sv": "Mätning med Profiler",
+            "en": "Measuring with the Profiler"
+          },
+          "lines": [
+            "Profiler visar hur lång tid varje rendering tar.",
+            "Mät alltid innan du optimerar."
+          ]
+        },
+        {
+          "t": 2497,
+          "title": {
+            "sv": "Sammanfattning",
+            "en": "Summary"
+          },
+          "lines": [
+            "Optimera där mätningen visar att det behövs.",
+            "Nästa vecka tittar vi på routing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1",
+      "courseId": "c1",
+      "week": 4,
+      "order": 1,
+      "status": "kommande",
+      "title": {
+        "sv": "Föreläsning 4: Routing med React Router",
+        "en": "Lecture 4: Routing with React Router"
+      },
+      "short": {
+        "sv": "Routing",
+        "en": "Routing"
+      }
+    },
+    {
+      "id": "u2",
+      "courseId": "c1",
+      "week": 5,
+      "order": 1,
+      "status": "kommande",
+      "title": {
+        "sv": "Föreläsning 5: Testning av komponenter",
+        "en": "Lecture 5: Testing components"
+      },
+      "short": {
+        "sv": "Testning",
+        "en": "Testing"
+      }
+    },
+    {
+      "id": "v4",
+      "courseId": "c2",
+      "week": 1,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v4.mp4",
+      "thumb": "v4.jpg",
+      "duration": 2478,
+      "title": {
+        "sv": "Användarcentrerad design i praktiken",
+        "en": "User-centred design in practice"
+      },
+      "short": {
+        "sv": "Användarcentrerad design",
+        "en": "User-centred design"
+      },
+      "description": {
+        "sv": "UCD-processen steg för steg: från att förstå användaren till att utvärdera prototyper tillsammans med riktiga användare.",
+        "en": "The UCD process step by step: from understanding the user to evaluating prototypes together with real users."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "UCD-processen",
+            "en": "The UCD process"
+          },
+          "lines": [
+            "Användarcentrerad design sätter användarens behov i centrum.",
+            "Processen är iterativ och upprepas tills lösningen fungerar."
+          ]
+        },
+        {
+          "t": 620,
+          "title": {
+            "sv": "Personas",
+            "en": "Personas"
+          },
+          "lines": [
+            "En persona är en fiktiv men realistisk användare.",
+            "Personas hjälper teamet att fatta beslut för rätt målgrupp."
+          ]
+        },
+        {
+          "t": 1239,
+          "title": {
+            "sv": "Prototyper på olika nivåer",
+            "en": "Prototypes at different levels"
+          },
+          "lines": [
+            "Lågupplösta prototyper är snabba och billiga att ändra.",
+            "Högupplösta prototyper passar för användartester."
+          ]
+        },
+        {
+          "t": 1858,
+          "title": {
+            "sv": "Utvärdering med användare",
+            "en": "Evaluation with users"
+          },
+          "lines": [
+            "Låt användaren lösa uppgifter medan du observerar.",
+            "Kombinera observation med enkäter som SUS."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "courseId": "c2",
+      "week": 2,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v5.mp4",
+      "thumb": "v5.jpg",
+      "duration": 2135,
+      "title": {
+        "sv": "Tillgänglighet och WCAG 2.2",
+        "en": "Accessibility and WCAG 2.2"
+      },
+      "short": {
+        "sv": "WCAG 2.2",
+        "en": "WCAG 2.2"
+      },
+      "description": {
+        "sv": "Vad innebär det att en webbplats är tillgänglig? Vi går igenom POUR-principerna och nyheterna i WCAG 2.2.",
+        "en": "What does it mean for a website to be accessible? We go through the POUR principles and what is new in WCAG 2.2."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Varför tillgänglighet?",
+            "en": "Why accessibility?"
+          },
+          "lines": [
+            "Tillgänglighet gynnar alla användare, inte bara vissa.",
+            "I EU är det dessutom ett lagkrav för många tjänster."
+          ]
+        },
+        {
+          "t": 534,
+          "title": {
+            "sv": "POUR-principerna",
+            "en": "The POUR principles"
+          },
+          "lines": [
+            "Innehållet ska vara möjligt att uppfatta, hantera, förstå och robust.",
+            "Varje riktlinje i WCAG hör till en av de fyra principerna."
+          ]
+        },
+        {
+          "t": 1068,
+          "title": {
+            "sv": "Nyheter i WCAG 2.2",
+            "en": "What is new in WCAG 2.2"
+          },
+          "lines": [
+            "WCAG 2.2 lägger till krav på synligt fokus och målstorlek.",
+            "Dragrörelser ska också kunna ersättas med enkla klick."
+          ]
+        },
+        {
+          "t": 1601,
+          "title": {
+            "sv": "Testverktyg",
+            "en": "Testing tools"
+          },
+          "lines": [
+            "Automatiska verktyg hittar ungefär en tredjedel av problemen.",
+            "Testa alltid också med tangentbord och skärmläsare."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "courseId": "c2",
+      "week": 3,
+      "order": 1,
+      "status": "utkast",
+      "media": "v6.mp4",
+      "thumb": "v6.jpg",
+      "duration": 1682,
+      "title": {
+        "sv": "Kognitiv belastning i gränssnitt",
+        "en": "Cognitive load in interfaces"
+      },
+      "short": {
+        "sv": "Kognitiv belastning",
+        "en": "Cognitive load"
+      },
+      "description": {
+        "sv": "Arbetsminnets begränsningar och hur gränssnitt kan designas för att minska onödig belastning.",
+        "en": "The limits of working memory and how interfaces can be designed to reduce unnecessary load."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Arbetsminnet",
+            "en": "Working memory"
+          },
+          "lines": [
+            "Arbetsminnet kan bara hålla ett fåtal saker samtidigt.",
+            "Därför ska gränssnitt inte kräva att användaren minns för mycket."
+          ]
+        },
+        {
+          "t": 561,
+          "title": {
+            "sv": "Tre typer av belastning",
+            "en": "Three types of load"
+          },
+          "lines": [
+            "Man brukar skilja på inneboende, extern och relevant belastning.",
+            "Design kan framför allt minska den externa belastningen."
+          ]
+        },
+        {
+          "t": 1121,
+          "title": {
+            "sv": "Designmönster som avlastar",
+            "en": "Design patterns that reduce load"
+          },
+          "lines": [
+            "Progressiv visning döljer det som inte behövs just nu.",
+            "Igenkänning är lättare än att komma ihåg."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "courseId": "c2",
+      "week": 4,
+      "order": 1,
+      "status": "kommande",
+      "title": {
+        "sv": "Användartester i praktiken",
+        "en": "User testing in practice"
+      },
+      "short": {
+        "sv": "Användartester",
+        "en": "User testing"
+      }
+    },
+    {
+      "id": "v7",
+      "courseId": "c3",
+      "week": 1,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v7.mp4",
+      "thumb": "v7.jpg",
+      "duration": 2659,
+      "title": {
+        "sv": "Relationsmodellen och normalisering",
+        "en": "The relational model and normalisation"
+      },
+      "short": {
+        "sv": "Normalisering",
+        "en": "Normalisation"
+      },
+      "description": {
+        "sv": "Tabeller, nycklar och relationer. Vi normaliserar en databas steg för steg till tredje normalformen.",
+        "en": "Tables, keys and relations. We normalise a database step by step to third normal form."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Tabeller och nycklar",
+            "en": "Tables and keys"
+          },
+          "lines": [
+            "En relation består av rader och kolumner.",
+            "Primärnyckeln identifierar varje rad unikt."
+          ]
+        },
+        {
+          "t": 665,
+          "title": {
+            "sv": "Första normalformen",
+            "en": "First normal form"
+          },
+          "lines": [
+            "Varje cell ska innehålla ett enda värde.",
+            "Upprepade grupper flyttas till egna tabeller."
+          ]
+        },
+        {
+          "t": 1330,
+          "title": {
+            "sv": "Andra och tredje normalformen",
+            "en": "Second and third normal form"
+          },
+          "lines": [
+            "Alla attribut ska bero på hela nyckeln.",
+            "Och på ingenting annat än nyckeln."
+          ]
+        },
+        {
+          "t": 1994,
+          "title": {
+            "sv": "När bryter man mot reglerna?",
+            "en": "When should the rules be broken?"
+          },
+          "lines": [
+            "Ibland denormaliserar man för prestandans skull.",
+            "Det ska alltid vara ett medvetet beslut."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "courseId": "c3",
+      "week": 2,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v8.mp4",
+      "thumb": "v8.jpg",
+      "duration": 2016,
+      "title": {
+        "sv": "SQL-joins steg för steg",
+        "en": "SQL joins step by step"
+      },
+      "short": {
+        "sv": "SQL-joins",
+        "en": "SQL joins"
+      },
+      "description": {
+        "sv": "INNER, LEFT, RIGHT och FULL JOIN förklarade med exempel och visualiseringar.",
+        "en": "INNER, LEFT, RIGHT and FULL JOIN explained with examples and visualisations."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Varför joins?",
+            "en": "Why joins?"
+          },
+          "lines": [
+            "Data som är normaliserad ligger i flera tabeller.",
+            "Med joins sätter vi ihop den igen."
+          ]
+        },
+        {
+          "t": 672,
+          "title": {
+            "sv": "INNER JOIN",
+            "en": "INNER JOIN"
+          },
+          "lines": [
+            "INNER JOIN returnerar bara rader som matchar i båda tabellerna.",
+            "Det är den vanligaste typen av join."
+          ]
+        },
+        {
+          "t": 1344,
+          "title": {
+            "sv": "LEFT och RIGHT JOIN",
+            "en": "LEFT and RIGHT JOIN"
+          },
+          "lines": [
+            "LEFT JOIN behåller alla rader från den vänstra tabellen.",
+            "Saknade värden blir NULL."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "courseId": "c3",
+      "week": 3,
+      "order": 1,
+      "status": "kommande",
+      "title": {
+        "sv": "Index och prestanda",
+        "en": "Indexes and performance"
+      },
+      "short": {
+        "sv": "Index",
+        "en": "Indexes"
+      }
+    },
+    {
+      "id": "u5",
+      "courseId": "c3",
+      "week": 4,
+      "order": 1,
+      "status": "kommande",
+      "title": {
+        "sv": "Transaktioner",
+        "en": "Transactions"
+      },
+      "short": {
+        "sv": "Transaktioner",
+        "en": "Transactions"
+      }
+    },
+    {
+      "id": "v9",
+      "courseId": "c4",
+      "week": 1,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v9.mp4",
+      "thumb": "v9.jpg",
+      "duration": 2343,
+      "title": {
+        "sv": "Tidskomplexitet och Big O",
+        "en": "Time complexity and Big O"
+      },
+      "short": {
+        "sv": "Big O",
+        "en": "Big O"
+      },
+      "description": {
+        "sv": "Hur mäter man hur effektiv en algoritm är? Introduktion till asymptotisk analys och Big O-notation.",
+        "en": "How do you measure how efficient an algorithm is? An introduction to asymptotic analysis and Big O notation."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Att mäta effektivitet",
+            "en": "Measuring efficiency"
+          },
+          "lines": [
+            "Körtid i sekunder beror på datorn.",
+            "Därför räknar vi istället antalet steg."
+          ]
+        },
+        {
+          "t": 781,
+          "title": {
+            "sv": "Big O-notation",
+            "en": "Big O notation"
+          },
+          "lines": [
+            "Big O beskriver hur tiden växer med indatats storlek.",
+            "Konstanter och lägre termer ignoreras."
+          ]
+        },
+        {
+          "t": 1562,
+          "title": {
+            "sv": "Vanliga komplexitetsklasser",
+            "en": "Common complexity classes"
+          },
+          "lines": [
+            "Konstant, logaritmisk, linjär och kvadratisk tid.",
+            "Skillnaden blir enorm för stora indata."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "courseId": "c4",
+      "week": 2,
+      "order": 1,
+      "status": "publicerad",
+      "media": "v10.mp4",
+      "thumb": "v10.jpg",
+      "duration": 2840,
+      "title": {
+        "sv": "Sortering: från bubblesort till quicksort",
+        "en": "Sorting: from bubble sort to quicksort"
+      },
+      "short": {
+        "sv": "Sorteringsalgoritmer",
+        "en": "Sorting algorithms"
+      },
+      "description": {
+        "sv": "Vi jämför enkla och effektiva sorteringsalgoritmer och analyserar deras tidskomplexitet.",
+        "en": "We compare simple and efficient sorting algorithms and analyse their time complexity."
+      },
+      "chapters": [
+        {
+          "t": 0,
+          "title": {
+            "sv": "Bubblesort",
+            "en": "Bubble sort"
+          },
+          "lines": [
+            "Bubblesort jämför grannar och byter plats vid behov.",
+            "Enkel att förstå men långsam för stora listor."
+          ]
+        },
+        {
+          "t": 710,
+          "title": {
+            "sv": "Insertion sort",
+            "en": "Insertion sort"
+          },
+          "lines": [
+            "Insertion sort bygger upp en sorterad del element för element.",
+            "Den är snabb för nästan sorterade listor."
+          ]
+        },
+        {
+          "t": 1420,
+          "title": {
+            "sv": "Mergesort",
+            "en": "Merge sort"
+          },
+          "lines": [
+            "Mergesort delar listan i halvor och sorterar dem rekursivt.",
+            "Den har alltid tidskomplexiteten n log n."
+          ]
+        },
+        {
+          "t": 2130,
+          "title": {
+            "sv": "Quicksort",
+            "en": "Quicksort"
+          },
+          "lines": [
+            "Quicksort väljer ett pivotelement och partitionerar listan.",
+            "I praktiken är den ofta snabbast."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "courseId": "c4",
+      "week": 3,
+      "order": 1,
+      "status": "kommande",
+      "title": {
+        "sv": "Länkade listor, stackar och köer",
+        "en": "Linked lists, stacks and queues"
+      },
+      "short": {
+        "sv": "Listor, stackar, köer",
+        "en": "Lists, stacks, queues"
+      }
+    },
+    {
+      "id": "u7",
+      "courseId": "c4",
+      "week": 4,
+      "order": 1,
+      "status": "kommande",
+      "title": {
+        "sv": "Träd och binärsökning",
+        "en": "Trees and binary search"
+      },
+      "short": {
+        "sv": "Träd",
+        "en": "Trees"
+      }
+    }
+  ]
+}

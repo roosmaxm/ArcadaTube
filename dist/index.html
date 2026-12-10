@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ArcadaTube</title>
+  <!-- Sidan har för tillfället ingen ikon. En tom ikon hindrar webbläsaren från att
+       fråga efter /favicon.ico. Den tidigare ikonen och logotypen finns i arkiv/logo/. -->
+  <link rel="icon" href="data:,">
+  <script>
+    // Temat sätts innan React startar, annars blinkar sidan i fel tema.
+    // Sidan är bara på engelska, så ett gammalt sparat språkval tas bort.
+    try {
+      var theme = JSON.parse(localStorage.getItem('arcadatube.app.theme'));
+      if (theme) document.documentElement.dataset.theme = theme;
+      localStorage.removeItem('arcadatube.app.lang');
+    } catch (e) { /* privat läge eller blockerad lagring */ }
+    // Kurslistan behövs på varje sida (sidomenyn) och hämtas direkt i stället för efter
+    // att JavaScript har körts, vilket förkortar tiden till LCP. Länken skapas här och
+    // inte som <link> i HTML, eftersom Vite annars bäddar in api/courses.php vid bygget.
+    var preload = document.createElement('link');
+    preload.rel = 'preload';
+    preload.as = 'fetch';
+    preload.crossOrigin = 'anonymous';
+    preload.href = '../api/courses.php?lang=en';
+    document.head.appendChild(preload);
+  </script>
+  <script type="module" crossorigin src="./assets/index-CH3LTaZT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-l496NYAc.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

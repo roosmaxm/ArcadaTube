@@ -1,0 +1,26 @@
+{
+  "name": "arcadatube-tools",
+  "private": true,
+  "description": "Tester och mätningar för ArcadaTube. Gränssnittstesterna styr Chrome med puppeteer-core.",
+  "type": "module",
+  "scripts": {
+    "test:uppladdning": "node test-uppladdning.mjs",
+    "test:gransnitt": "node test-gransnitt.mjs",
+    "test:gransnitt-spelare": "node test-gransnitt-spelare.mjs",
+    "test:gransnitt-kurser": "node test-gransnitt-kurser.mjs",
+    "test:gransnitt-konto": "node test-gransnitt-konto.mjs",
+    "test:gransnitt-uppladdning": "node test-gransnitt-uppladdning.mjs",
+    "test:gransnitt-kurs": "node test-gransnitt-kurs.mjs",
+    "test:gransnitt-roll": "node test-gransnitt-roll.mjs",
+    "test:gransnitt-redigera": "node test-gransnitt-redigera.mjs",
+    "test:kompatibilitet": "node test-kompatibilitet.mjs",
+    "matning:prestanda": "node matning-prestanda.mjs",
+    "matning:cwv": "node matning-cwv.mjs",
+    "granskning:axe": "node granskning-axe.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "puppeteer-core": "^23.11.1",
+    "web-vitals": "^4.2.4"
+  }
+}

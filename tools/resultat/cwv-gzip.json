@@ -1,0 +1,22 @@
+{
+  "datum": "2026-12-09",
+  "server": "tools/server-komprimering.mjs (gzip), Lighthouse 12 mobil, median av 3",
+  "lighthouse": {
+    "startsidan/mobil": {
+      "lcp": 2660,
+      "fcp": 1370,
+      "score": 96,
+      "bytes": 340683
+    },
+    "videosidan/mobil": {
+      "lcp": 2201,
+      "fcp": 1360,
+      "score": 98,
+      "bytes": 230868
+    }
+  },
+  "javascript": {
+    "okomprimerad": 318695,
+    "gzip": 100901
+  }
+}

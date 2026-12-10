@@ -1,0 +1,77 @@
+{
+  "datum": "2026-12-09",
+  "cpuThrottling": 4,
+  "korningar": 5,
+  "föreläsning": "v3",
+  "resultat": {
+    "uppspelning/isolerad": {
+      "commits": 36,
+      "renderMs": 17.2,
+      "renders": {
+        "spelaren": 5,
+        "spelknappen": 2,
+        "tiden": 9,
+        "tidslinjen": 19
+      }
+    },
+    "uppspelning/naiv": {
+      "commits": 53,
+      "renderMs": 66.4,
+      "renders": {
+        "kapitellistan": 19,
+        "sidan": 19,
+        "spelaren": 23,
+        "spelknappen": 2,
+        "spellistans rader": 76,
+        "tiden": 10,
+        "tidslinjen": 19
+      }
+    },
+    "spolning/isolerad": {
+      "commits": 40,
+      "renderMs": 13.2,
+      "renders": {
+        "tiden": 20,
+        "tidslinjen": 20
+      }
+    },
+    "spolning/naiv": {
+      "commits": 60,
+      "renderMs": 62,
+      "renders": {
+        "kapitellistan": 20,
+        "sidan": 20,
+        "spelaren": 20,
+        "spellistans rader": 80,
+        "tiden": 20,
+        "tidslinjen": 20
+      }
+    },
+    "kapitelbyte/isolerad": {
+      "commits": 43,
+      "renderMs": 21.8,
+      "renders": {
+        "kapitellistan": 5,
+        "kapitelnamnet": 5,
+        "spelaren": 5,
+        "spelknappen": 2,
+        "tiden": 6,
+        "tidslinjen": 21
+      }
+    },
+    "kapitelbyte/naiv": {
+      "commits": 69,
+      "renderMs": 84,
+      "renders": {
+        "kapitellistan": 32,
+        "kapitelnamnet": 5,
+        "sidan": 27,
+        "spelaren": 31,
+        "spelknappen": 2,
+        "spellistans rader": 108,
+        "tiden": 7,
+        "tidslinjen": 21
+      }
+    }
+  }
+}

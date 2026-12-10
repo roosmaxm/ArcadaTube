@@ -1,0 +1,306 @@
+{
+  "datum": "2026-12-10",
+  "taggar": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "resultat": {
+    "startsidan (light, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "violations": []
+    },
+    "kurser (light, dator)": {
+      "passes": 27,
+      "incomplete": [],
+      "violations": []
+    },
+    "kurssidan (light, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "violations": []
+    },
+    "videosidan (light, dator)": {
+      "passes": 29,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        },
+        {
+          "id": "video-caption",
+          "nodes": 1
+        }
+      ],
+      "violations": []
+    },
+    "sok (light, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "violations": []
+    },
+    "historik (light, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "violations": []
+    },
+    "sparade (light, dator)": {
+      "passes": 25,
+      "incomplete": [],
+      "violations": []
+    },
+    "studio (light, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 20
+        }
+      ],
+      "violations": []
+    },
+    "uppladdning (light, dator)": {
+      "passes": 26,
+      "incomplete": [],
+      "violations": []
+    },
+    "ny kurs (light, dator)": {
+      "passes": 25,
+      "incomplete": [],
+      "violations": []
+    },
+    "redigera föreläsning (light, dator)": {
+      "passes": 26,
+      "incomplete": [],
+      "violations": []
+    },
+    "saknas (404) (light, dator)": {
+      "passes": 25,
+      "incomplete": [],
+      "violations": []
+    },
+    "videosidan med textning och meny (light)": {
+      "passes": 32,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 22
+        },
+        {
+          "id": "video-caption",
+          "nodes": 1
+        }
+      ],
+      "violations": []
+    },
+    "uppladdning med fel i formuläret (light)": {
+      "passes": 26,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "violations": []
+    },
+    "kurser med en prenumeration (light)": {
+      "passes": 27,
+      "incomplete": [],
+      "violations": []
+    },
+    "videosidan (light, mobil)": {
+      "passes": 29,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 14
+        },
+        {
+          "id": "video-caption",
+          "nodes": 1
+        }
+      ],
+      "violations": []
+    },
+    "startsidan mobil med utfälld meny (light)": {
+      "passes": 28,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "violations": []
+    },
+    "startsidan (dark, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "violations": []
+    },
+    "kurser (dark, dator)": {
+      "passes": 27,
+      "incomplete": [],
+      "violations": []
+    },
+    "kurssidan (dark, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "violations": []
+    },
+    "videosidan (dark, dator)": {
+      "passes": 29,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        },
+        {
+          "id": "video-caption",
+          "nodes": 1
+        }
+      ],
+      "violations": []
+    },
+    "sok (dark, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "violations": []
+    },
+    "historik (dark, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "violations": []
+    },
+    "sparade (dark, dator)": {
+      "passes": 25,
+      "incomplete": [],
+      "violations": []
+    },
+    "studio (dark, dator)": {
+      "passes": 27,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 20
+        }
+      ],
+      "violations": []
+    },
+    "uppladdning (dark, dator)": {
+      "passes": 26,
+      "incomplete": [],
+      "violations": []
+    },
+    "ny kurs (dark, dator)": {
+      "passes": 25,
+      "incomplete": [],
+      "violations": []
+    },
+    "redigera föreläsning (dark, dator)": {
+      "passes": 26,
+      "incomplete": [],
+      "violations": []
+    },
+    "saknas (404) (dark, dator)": {
+      "passes": 25,
+      "incomplete": [],
+      "violations": []
+    },
+    "videosidan med textning och meny (dark)": {
+      "passes": 32,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 22
+        },
+        {
+          "id": "video-caption",
+          "nodes": 1
+        }
+      ],
+      "violations": []
+    },
+    "uppladdning med fel i formuläret (dark)": {
+      "passes": 26,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "violations": []
+    },
+    "kurser med en prenumeration (dark)": {
+      "passes": 27,
+      "incomplete": [],
+      "violations": []
+    },
+    "videosidan (dark, mobil)": {
+      "passes": 29,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 14
+        },
+        {
+          "id": "video-caption",
+          "nodes": 1
+        }
+      ],
+      "violations": []
+    },
+    "startsidan mobil med utfälld meny (dark)": {
+      "passes": 28,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ],
+      "violations": []
+    }
+  }
+}
